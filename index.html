@@ -184,4 +184,1110 @@
       display: inline-flex;
       align-items: center;
       gap: 0.5rem;
-      font
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-light);
+      padding: 0.3rem 0.8rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+      letter-spacing: 0.02em;
+    }
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      animation: pulse 2.2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(1.35); }
+    }
+
+    .hero h1 {
+      font-family: "Lora", serif;
+      font-size: clamp(2.1rem, 4vw, 2.85rem);
+      line-height: 1.15;
+      margin-bottom: 0.5rem;
+    }
+    .subtitle {
+      font-size: 1.08rem;
+      font-weight: 500;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+    .meta-info {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 1.15rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1rem;
+      align-items: center;
+    }
+    .copy-email-btn {
+      background: none;
+      border: none;
+      color: var(--accent);
+      font-family: inherit;
+      font-size: inherit;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      padding: 0;
+    }
+    .copy-email-btn:hover { text-decoration: underline; }
+
+    .hero-bio {
+      color: var(--text);
+      font-size: 0.98rem;
+      max-width: 64ch;
+    }
+
+    /* Profile Photo Card */
+    .profile-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+    .profile-frame {
+      position: relative;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      padding: 6px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2), transparent 70%);
+      box-shadow: var(--shadow);
+      transition: transform 0.35s ease;
+    }
+    .profile-frame:hover {
+      transform: scale(1.03);
+    }
+    .profile-frame::before {
+      content: "";
+      position: absolute;
+      inset: -10px;
+      border-radius: 50%;
+      border: 1px dashed color-mix(in srgb, var(--accent) 40%, transparent);
+      animation: orbit 26s linear infinite;
+      pointer-events: none;
+    }
+    @keyframes orbit {
+      to { transform: rotate(360deg); }
+    }
+    .profile-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid var(--bg);
+      display: block;
+      background: var(--surface);
+    }
+    .profile-caption {
+      font-size: 0.82rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    /* Badges & Buttons */
+    .badge-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin: 1.25rem 0;
+    }
+    .badge {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.3rem 0.78rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      transition: transform 0.18s, border-color 0.18s, background-color 0.18s;
+    }
+    .badge:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      background: var(--accent-light);
+    }
+
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-top: 1.25rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.55rem 1.05rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 500;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface);
+      cursor: pointer;
+      transition: transform 0.18s, box-shadow 0.18s, border-color 0.18s, color 0.18s;
+    }
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.12);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    .btn-primary:hover {
+      opacity: 0.92;
+      color: #ffffff;
+    }
+
+    /* Highlights Strip */
+    .stats-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      margin: 2.5rem 0 3.25rem;
+    }
+    .stat-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem 1.15rem;
+      text-align: center;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .stat-box:hover {
+      border-color: var(--accent);
+      transform: translateY(-3px);
+    }
+    .stat-num {
+      font-family: "Lora", serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.2;
+    }
+    .stat-label {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 0.2rem;
+    }
+
+    /* Sections */
+    section.content-section { margin-bottom: 3.75rem; scroll-margin-top: 5rem; }
+    h1, h2, h3 { font-family: "Lora", serif; color: var(--text); }
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.35rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--border);
+    }
+    h2 { font-size: 1.65rem; }
+
+    /* Research Grid & Cards */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.35rem;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.75rem;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
+    }
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(300px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(96, 165, 250, 0.16), transparent 48%);
+      opacity: 0;
+      transition: opacity 0.2s;
+    }
+    .card:hover::before { opacity: 1; }
+    .card:hover {
+      transform: translateY(-5px);
+      background: var(--surface-hover);
+      border-color: color-mix(in srgb, var(--accent) 50%, var(--border));
+      box-shadow: var(--shadow);
+    }
+    .card h3 { font-size: 1.1rem; margin-bottom: 0.4rem; }
+    .card .date {
+      font-size: 0.78rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 0.45rem;
+      display: inline-block;
+      letter-spacing: 0.02em;
+    }
+    .card p { font-size: 0.91rem; color: var(--muted); }
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      padding-top: 0.5rem;
+      border-top: 1px dashed var(--border);
+    }
+    .mini-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+    .mini-tag {
+      font-size: 0.72rem;
+      padding: 0.15rem 0.5rem;
+      border-radius: 5px;
+      background: var(--bg-subtle);
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    /* Publications Controls */
+    .pub-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+    .filter-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.18s;
+    }
+    .filter-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .filter-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    .pub-search {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 0.42rem 0.85rem;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      font-family: inherit;
+      width: 230px;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .pub-search:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-light);
+    }
+
+    /* Lists */
+    .item-list { list-style: none; }
+    .item-list li {
+      padding: 1rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+      border-radius: 8px;
+      transition: background-color 0.18s, transform 0.18s, border-color 0.18s;
+    }
+    .item-list li:hover {
+      background: var(--surface);
+      transform: translateX(4px);
+    }
+    .item-list li:last-child { border-bottom: none; }
+    .item-list li.hidden { display: none; }
+    .pub-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.75rem;
+    }
+    .pub-title { font-weight: 600; color: var(--text); font-size: 0.96rem; }
+    .pub-authors { font-size: 0.88rem; color: var(--muted); margin-top: 0.2rem; }
+    .pub-authors strong { color: var(--text); font-weight: 600; }
+    .pub-venue { font-style: italic; color: var(--muted); font-size: 0.88rem; }
+    .pub-meta-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.35rem;
+    }
+    .pub-year {
+      display: inline-block;
+      background: var(--accent-light);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.76rem;
+      padding: 0.12rem 0.52rem;
+      border-radius: 5px;
+    }
+    .cite-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.74rem;
+      font-weight: 500;
+      padding: 0.16rem 0.5rem;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: all 0.15s;
+      white-space: nowrap;
+    }
+    .cite-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .link-tag {
+      font-size: 0.82rem;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .link-tag:hover { text-decoration: underline; }
+
+    /* Timeline for Experience */
+    .timeline {
+      list-style: none;
+      border-left: 2px solid var(--border);
+      padding-left: 1.25rem;
+      margin-left: 0.4rem;
+    }
+    .timeline li {
+      position: relative;
+      padding-bottom: 1.35rem;
+    }
+    .timeline li:last-child { padding-bottom: 0; }
+    .timeline li::before {
+      content: "";
+      position: absolute;
+      left: -1.62rem;
+      top: 0.35rem;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 2px solid var(--bg);
+      box-shadow: 0 0 0 2px var(--accent-light);
+    }
+
+    /* Tech Stack Pills */
+    .tech-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.5rem;
+    }
+    .tech-pill {
+      font-size: 0.78rem;
+      padding: 0.22rem 0.6rem;
+      border-radius: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    /* Reveal Animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      bottom: 1.5rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--text);
+      color: var(--bg);
+      padding: 0.6rem 1.15rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 300;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Back to Top */
+    .back-to-top {
+      position: fixed;
+      right: 1.25rem;
+      bottom: 1.25rem;
+      z-index: 90;
+      width: 42px;
+      height: 42px;
+      border: 1px solid var(--border);
+      border-radius: 50%;
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s, border-color 0.2s;
+    }
+    .back-to-top.visible {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+    .back-to-top:hover { border-color: var(--accent); transform: translateY(-3px); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2rem 1.5rem;
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    /* Responsive */
+    @media (max-width: 820px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 2.25rem 1.25rem 2.25rem;
+        gap: 1.75rem;
+      }
+      .profile-col { order: -1; }
+      .profile-frame { width: 180px; height: 180px; }
+      .meta-info, .badge-list, .social-links { justify-content: center; }
+      .hero-bio { margin: 0 auto; }
+      .stats-strip { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 600px) {
+      .nav-container { align-items: flex-start; }
+      .nav-links { gap: 0.65rem 0.9rem; }
+      .nav-links a { font-size: 0.82rem; }
+      .pub-search { width: 100%; }
+      .pub-header { flex-direction: column; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <nav>
+    <div class="nav-container">
+      <a href="#" class="nav-brand"><span class="nav-dot"></span>Viven Sharma</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#talks">Talks & Posters</a>
+        <a href="#experience">Experience</a>
+        <button class="theme-btn" id="theme-toggle" aria-label="Toggle dark mode">
+          <span id="theme-icon">🌙</span><span id="theme-label">Dark</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section with Subtle Interactive Wave Canvas -->
+  <div class="hero-wrapper" id="about">
+    <canvas id="wave-canvas" aria-hidden="true"></canvas>
+    <header class="hero">
+      <div>
+        <div class="status-pill"><span class="status-dot"></span>NASA JPL • Pasadena, CA</div>
+        <h1>Viven Sharma</h1>
+        <div class="subtitle">NASA Postdoctoral Program (NPP) Fellow • NASA Jet Propulsion Laboratory (Caltech)</div>
+        <div class="meta-info">
+          <span>4800 Oak Grove Drive, Pasadena, CA 91109</span>
+          <span>•</span>
+          <button class="copy-email-btn" id="copy-email" type="button" title="Click to copy email">
+            sharmaviven1@gmail.com 📋
+          </button>
+        </div>
+        <p class="hero-bio">
+          I am a geophysicist and computational scientist working at the intersection of <strong>geomechanics numerical modeling</strong>, <strong>physics-informed machine learning</strong>, and <strong>generative AI for geoscience</strong>. Currently a NASA Postdoctoral Fellow at NASA JPL (supervised by Dr. Surendra Adhikari), my research spans subduction zone stress states, mantle wedge serpentinization and natural hydrogen exploration, and LLM-assisted agentic workflows for geodynamic simulations.
+        </p>
+        <div class="badge-list">
+          <span class="badge">Geomechanics Numerical Modeling</span>
+          <span class="badge">Natural Hydrogen Exploration</span>
+          <span class="badge">GenAI for Geoscience</span>
+          <span class="badge">Physics-Informed ML</span>
+          <span class="badge">AI for Reliability Engineering</span>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/sharmaviven1" target="_blank" rel="noopener" class="btn btn-primary">GitHub (@sharmaviven1)</a>
+          <a href="https://orcid.org/0000-0002-4320-7533" target="_blank" rel="noopener" class="btn">ORCID</a>
+          <a href="mailto:sharmaviven1@gmail.com" class="btn">Email Me</a>
+        </div>
+      </div>
+
+      <!-- Profile Photo Column -->
+      <div class="profile-col">
+        <div class="profile-frame">
+          <!-- Replace profile.jpg with your local photo; falls back to your GitHub avatar automatically -->
+          <img
+            src="profile.jpg"
+            onerror="this.onerror=null; this.src='https://github.com/sharmaviven1.png';"
+            alt="Portrait of Viven Sharma"
+            class="profile-img"
+            width="240"
+            height="240"
+          >
+        </div>
+        <div class="profile-caption">Ph.D., Earth Sciences • Geophysicist & AI Researcher</div>
+      </div>
+    </header>
+  </div>
+
+  <main>
+    <!-- Quick Highlights Strip -->
+    <div class="stats-strip">
+      <div class="stat-box reveal">
+        <div class="stat-num">11</div>
+        <div class="stat-label">Papers & Preprints</div>
+      </div>
+      <div class="stat-box reveal">
+        <div class="stat-num">NASA NPP</div>
+        <div class="stat-label">Postdoctoral Fellow</div>
+      </div>
+      <div class="stat-box reveal">
+        <div class="stat-num">~5×</div>
+        <div class="stat-label">FNO Solver Speedup</div>
+      </div>
+      <div class="stat-box reveal">
+        <div class="stat-num">3.9 / 4.0</div>
+        <div class="stat-label">Ph.D. GPA (UMN)</div>
+      </div>
+    </div>
+
+    <!-- Research Section -->
+    <section id="research" class="content-section">
+      <div class="section-header">
+        <h2>Current & Recent Research</h2>
+      </div>
+      <div class="grid-2">
+        <div class="card reveal">
+          <div>
+            <span class="date">Jan 2025 – Present</span>
+            <h3>ASPECT-GPT: Agentic Geodynamic Workflows</h3>
+            <p>LLM-assisted agentic framework leveraging DeepSeek Coder V2 (16B) to automate parameter generation and geodynamic simulation workflows in ASPECT.</p>
+          </div>
+          <div class="card-footer">
+            <div class="mini-tags"><span class="mini-tag">LLMs</span><span class="mini-tag">ASPECT</span><span class="mini-tag">Agents</span></div>
+            <a href="https://github.com/sharmaviven1/aspect-gpt" target="_blank" rel="noopener" class="link-tag">GitHub →</a>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <div>
+            <span class="date">May 2024 – Present</span>
+            <h3>Mantle Wedge Serpentinization & Geologic H<sub>2</sub></h3>
+            <p>Finite element modeling investigating the mechanics of mantle wedge serpentinites and their natural hydrogen generation potential in subduction forearcs (with Dr. Ikuko Wada).</p>
+          </div>
+          <div class="card-footer">
+            <div class="mini-tags"><span class="mini-tag">FEM</span><span class="mini-tag">Geologic H₂</span><span class="mini-tag">Geomechanics</span></div>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <div>
+            <span class="date">Jan 2025 – Jan 2026</span>
+            <h3>Fourier Neural Operators for Geodynamics</h3>
+            <p>Hybrid Fourier Neural Operator–Finite Difference surrogate-solver framework achieving ~5× simulation wall-time speedup via physics-aware initialization.</p>
+          </div>
+          <div class="card-footer">
+            <div class="mini-tags"><span class="mini-tag">FNO</span><span class="mini-tag">PyTorch</span><span class="mini-tag">PDEs</span></div>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <div>
+            <span class="date">May 2021 – Present</span>
+            <h3>Subduction Forearc Stress States</h3>
+            <p>Investigating spatial variability of stress orientations in subduction forearcs by integrating numerical mechanical models with earthquake focal mechanism inversions.</p>
+          </div>
+          <div class="card-footer">
+            <div class="mini-tags"><span class="mini-tag">PyLith</span><span class="mini-tag">Tectonophysics</span></div>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <div>
+            <span class="date">Aug 2023 – Jan 2025</span>
+            <h3>Zero-Shot Seismic & GPR Denoising</h3>
+            <p>Fast Deep Image Prior and deep random projection methods for blind, single-instance denoising of seismic and ground-penetrating radar trace images (with Dr. Raunak Manekar).</p>
+          </div>
+          <div class="card-footer">
+            <div class="mini-tags"><span class="mini-tag">Deep Learning</span><span class="mini-tag">GPR</span><span class="mini-tag">Zero-Shot</span></div>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <div>
+            <span class="date">Reliability & Criticality AI</span>
+            <h3>Bayesian Neural Networks & Fuzzy ANP</h3>
+            <p>Uncertainty-aware component criticality analysis for industrial manufacturing systems combining expert elicitation with Bayesian deep learning.</p>
+          </div>
+          <div class="card-footer">
+            <div class="mini-tags"><span class="mini-tag">Bayesian NN</span><span class="mini-tag">Reliability</span></div>
+            <a href="https://github.com/sharmaviven1/Bayesian-Neural-Network-for-Criticality-Uncertainity-Analysis" target="_blank" rel="noopener" class="link-tag">GitHub →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section id="publications" class="content-section">
+      <div class="section-header">
+        <h2>Publications</h2>
+        <span id="pub-count" style="font-size: 0.85rem; color: var(--muted);">Showing 11 of 11</span>
+      </div>
+
+      <div class="pub-controls">
+        <div class="filter-pills" role="tablist" aria-label="Filter publications by topic">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="geodynamics">Geodynamics</button>
+          <button class="filter-btn" data-filter="ai">AI & ML</button>
+          <button class="filter-btn" data-filter="reliability">Reliability & Energy</button>
+          <button class="filter-btn" data-filter="preprint">Under Review / In Prep</button>
+        </div>
+        <input type="search" id="pub-search" class="pub-search" placeholder="Search title, venue, year..." aria-label="Search publications">
+      </div>
+
+      <ul class="item-list" id="pub-list">
+        <li class="reveal" data-tags="ai reliability">
+          <div class="pub-header">
+            <span class="pub-title">Uncertainty-aware component criticality analysis using expert-informed Bayesian neural networks: A CNC lathe case study</span>
+            <button class="cite-btn" type="button">Copy Cite</button>
+          </div>
+          <div class="pub-authors"><strong>Viven Sharma</strong>, Aditya Patil, Laxman Zanwar, & Nishad Sahu</div>
+          <div class="pub-meta-row"><span class="pub-venue">Computers & Industrial Engineering (Elsevier, IF: 7.3)</span><span class="pub-year">2026</span></div>
+        </li>
+
+        <li class="reveal" data-tags="geodynamics">
+          <div class="pub-header">
+            <span class="pub-title">Stress state of forearc mantle wedge corner: Investigating the role of serpentinization using numerical modeling</span>
+            <button class="cite-btn" type="button">Copy Cite</button>
+          </div>
+          <div class="pub-authors"><strong>Viven Sharma</strong> and Ikuko Wada</div>
+          <div class="pub-meta-row"><span class="pub-venue">Geophysical Research Letters (Wiley, IF: 5.0)</span><span class="pub-year">2026</span></div>
+        </li>
+
+        <li class="reveal" data-tags="ai geodynamics">
+          <div class="pub-header">
+            <span class="pub-title">Fourier Neural Operators for Geodynamic Modeling: A Hybrid Surrogate-Solver Framework</span>
+            <button class="cite-btn" type="button">Copy Cite</button>
+          </div>
+          <div class="pub-authors"><strong>Viven Sharma</strong></div>
+          <div class="pub-meta-row"><span class="pub-venue">ICLR 2026 Workshop on AI & PDE, Rio de Janeiro, Brazil</span><span class="pub-year">2026</span></div>
+        </li>
+
+        <li class="reveal" data-tags="geodynamics">
+          <div class="pub-header">
+            <span class="pub-title">Inner Forearc Stress State and Plate Coupling</span>
+            <button class="cite-btn" type="button">Copy Cite</button>
+          </div>
+          <div class="pub-authors"><strong>Viven Sharma</strong>, Ikuko Wada, and Joe Rippke</div>
+          <div class="pub-meta-row"><span class="pub-venue">Geochemistry, Geophysics, Geosystems (Wiley, IF: 3.0)</span><span class="pub-year">2025</span></div>
+        </li>
+
+        <li class="reveal" data-tags="ai geodynamics">
+          <div class="pub-header">
+            <span class="pub-title">Accelerated Blind Denoising of GPR Data via Deep Random Projections</span>
+            <button class="cite-btn" type="button">Copy Cite</button>
+          </div>
+          <div class="pub-authors"><strong>Viven Sharma</strong> and Raunak Manekar</div>
+          <div class="pub-meta-row"><span class="pub-venue">NeurIPS 2025 Workshop on Machine Learning and the Physical Sciences (ML4PS), San Diego, CA</span><span class="pub-year">2025</span></div>
+        </li>
+
+        <li class="reveal" data-tags="ai reliability">
+          <div class="pub-header">
+            <span class="pub-title">Farmer adoption-based prompt networking and modeling for targeting optimal agro-conservation practices</span>
+            <button class="cite-btn" type="button">Copy Cite</button>
+          </div>
+          <div class="pub-authors">Shubham Aggarwal, <strong>Viven Sharma</strong>, Srinivas Rallapalli, Christian Lenhart, Joe Magner</div>
+          <div class="pub-meta-row"><span class="pub-venue">Environmental Modelling & Software (Elsevier, IF: 4.9)</span><span class="pub-year">2024</span></div>
+        </li>
+
+        <li class="reveal" data-tags="reliability">
+          <div class="pub-header">
+            <span class="pub-title">A fuzzy ANP-based criticality analysis of reliability-centered maintenance for CNC lathe machine components</span>
+            <button class="cite-btn" type="button">Copy Cite</button>
+          </div>
+          <div class="pub-authors">Abdulaziz Alkabaa, Osman Talyan, Bulent Guloglu, Shefaa Baik, <strong>Viven Sharma</strong>, et al.</div>
+          <div class="pub-meta-row"><span class="pub-venue">Journal of Radiation Research and Applied Sciences (Elsevier, IF: 2.5)</span><span class="pub-year">2024</span></div>
+        </li>
+
+        <li class="reveal" data-tags="reliability">
+          <div class="pub-header">
+            <span class="pub-title">Performance Assessment of Residential Building Envelopes Enhanced with Phase Change Materials</span>
+            <button class="cite-btn" type="button">Copy Cite</button>
+          </div>
+          <div class="pub-authors"><strong>Viven Sharma</strong> and Aakash C. Rai</div>
+          <div class="pub-meta-row"><span class="pub-venue">Energy and Buildings (Elsevier, IF: 7.2)</span><span class="pub-year">2020</span></div>
+        </li>
+
+        <li class="reveal" data-tags="geodynamics preprint">
+          <div class="pub-header">
+            <span class="pub-title">Stress States in Subduction Zone Forearcs: Mechanical Models and Observational Comparisons</span>
+            <button class="cite-btn" type="button">Copy Cite</button>
+          </div>
+          <div class="pub-authors"><strong>Viven Sharma</strong> and Ikuko Wada</div>
+          <div class="pub-meta-row"><span class="pub-venue">JGR Solid Earth (Wiley, IF: 4.1)</span><span class="pub-year">Under Review</span></div>
+        </li>
+
+        <li class="reveal" data-tags="ai geodynamics preprint">
+          <div class="pub-header">
+            <span class="pub-title">Can Large Language Models Write Geodynamic Simulation Code? A Round-Trip Benchmark for ASPECT Parameter Files</span>
+            <button class="cite-btn" type="button">Copy Cite</button>
+          </div>
+          <div class="pub-authors"><strong>Viven Sharma</strong>, Abdulla Wasif, Saarth Patil, Krishna Garg, and Dhruv Kumar</div>
+          <div class="pub-meta-row"><span class="pub-year">In Preparation</span></div>
+        </li>
+
+        <li class="reveal" data-tags="ai geodynamics preprint">
+          <div class="pub-header">
+            <span class="pub-title">ASPECT-GPT: LLM assisted AI agent for automating geodynamic simulation workflows</span>
+            <button class="cite-btn" type="button">Copy Cite</button>
+          </div>
+          <div class="pub-authors"><strong>Viven Sharma</strong>, Dvij Mehta, and Aditya Patil</div>
+          <div class="pub-meta-row"><span class="pub-year">In Preparation</span></div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Talks & Posters -->
+    <section id="talks" class="content-section">
+      <div class="section-header">
+        <h2>Selected Talks & Posters</h2>
+      </div>
+      <ul class="item-list">
+        <li class="reveal"><span class="pub-title">ASPECT-GPT: LLM assisted AI agent for automating geodynamic simulation workflows</span> <span class="pub-year">Talk</span><br><span class="pub-venue">AGU Fall Meeting (Earth's Deep Interior), New Orleans & GenAI4Science Workshop, Minneapolis • 2025</span></li>
+        <li class="reveal"><span class="pub-title">The state of stress in the forearc mantle wedge corner and the overriding crust</span> <span class="pub-year">Poster</span><br><span class="pub-venue">AGU Fall Meeting, New Orleans, USA • 2025</span></li>
+        <li class="reveal"><span class="pub-title">Forearc stresses from numerical modeling and geophysical observations</span> <span class="pub-year">Talk</span><br><span class="pub-venue">AGU Fall Meeting (Tectonophysics Section), Washington, DC • 2024</span></li>
+        <li class="reveal"><span class="pub-title">Fast & efficient single instance subsurface image denoising using deep learning</span> <span class="pub-year">Poster</span><br><span class="pub-venue">AGU Fall Meeting, Washington, DC • 2024</span></li>
+        <li class="reveal"><span class="pub-title">Effect of a cold mantle wedge corner on the state of stress in the forearc</span> <span class="pub-year">Poster</span><br><span class="pub-venue">AGU Fall Meeting, San Francisco, CA • 2023</span></li>
+      </ul>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience" class="content-section">
+      <div class="section-header">
+        <h2>Experience & Education</h2>
+      </div>
+      <div class="grid-2">
+        <div class="reveal">
+          <h3 style="margin-bottom: 1rem;">Positions</h3>
+          <ul class="timeline">
+            <li>
+              <div class="pub-title">NASA Postdoctoral Fellow</div>
+              <div class="pub-venue">NASA Jet Propulsion Laboratory, Caltech • Sept 2026 – Present</div>
+              <small style="color: var(--muted);">Supervisor: Dr. Surendra Adhikari</small>
+            </li>
+            <li>
+              <div class="pub-title">Graduate Research Student</div>
+              <div class="pub-venue">University of Minnesota Twin Cities • Jan 2021 – May 2026</div>
+              <small style="color: var(--muted);">Advisor: Dr. Ikuko Wada</small>
+            </li>
+            <li>
+              <div class="pub-title">Research Assistant</div>
+              <div class="pub-venue">BITS Pilani, Dept. of Mechanical Engineering • Nov 2018 – May 2020</div>
+              <small style="color: var(--muted);">Advisor: Dr. Aakash C. Rai</small>
+            </li>
+            <li>
+              <div class="pub-title">Operations Analyst</div>
+              <div class="pub-venue">Industrial Metal Components, Jodhpur • Aug 2017 – Oct 2018</div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="reveal">
+          <h3 style="margin-bottom: 1rem;">Education, Honors & Stack</h3>
+          <ul class="timeline">
+            <li>
+              <div class="pub-title">Ph.D. in Earth Sciences (GPA: 3.9/4.0)</div>
+              <div class="pub-venue">University of Minnesota Twin Cities • 2021 – 2026</div>
+            </li>
+            <li>
+              <div class="pub-title">B.E. (Hons.) in Manufacturing Engineering</div>
+              <div class="pub-venue">BITS Pilani • 2013 – 2017</div>
+            </li>
+            <li>
+              <div class="pub-title">Fellowships & Awards</div>
+              <div class="pub-venue" style="font-style: normal; margin-top: 0.25rem;">
+                • NASA Postdoctoral Fellowship (2026)<br>
+                • Doctoral Dissertation Fellowship, UMN (2025)<br>
+                • Fisher Fellowship (2023) & Zoltai Fellowship (2022), UMN
+              </div>
+            </li>
+            <li>
+              <div class="pub-title">Technical Stack</div>
+              <div class="tech-pills">
+                <span class="tech-pill">PyLith</span>
+                <span class="tech-pill">ASPECT</span>
+                <span class="tech-pill">PyTorch</span>
+                <span class="tech-pill">Julia</span>
+                <span class="tech-pill">scikit-learn</span>
+                <span class="tech-pill">MATLAB</span>
+                <span class="tech-pill">SimScale</span>
+                <span class="tech-pill">AutoCAD</span>
+                <span class="tech-pill">LaTeX</span>
+                <span class="tech-pill">EnergyPlus</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Viven Sharma • Pasadena, CA • Built for GitHub Pages
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">↑</button>
+
+  <script>
+    const root = document.documentElement;
+    const toggleBtn = document.getElementById("theme-toggle");
+    const themeIcon = document.getElementById("theme-icon");
+    const themeLabel = document.getElementById("theme-label");
+    const progressBar = document.getElementById("scroll-progress");
+    const backToTop = document.getElementById("back-to-top");
+    const toast = document.getElementById("toast");
+
+    let toastTimer;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 2200);
+    }
+
+    // Theme Handling
+    function applyTheme(theme) {
+      root.setAttribute("data-theme", theme);
+      const isDark = theme === "dark";
+      themeIcon.textContent = isDark ? "☀️" : "🌙";
+      themeLabel.textContent = isDark ? "Light" : "Dark";
+    }
+    const savedTheme = localStorage.getItem("theme");
+    if (savedTheme) {
+      applyTheme(savedTheme);
+    } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+      applyTheme("dark");
+    }
+    toggleBtn.addEventListener("click", () => {
+      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      applyTheme(next);
+      localStorage.setItem("theme", next);
+    });
+
+    // Copy Email
+    document.getElementById("copy-email").addEventListener("click", () => {
+      navigator.clipboard.writeText("sharmaviven1@gmail.com")
+        .then(() => showToast("Email copied to clipboard!"))
+        .catch(() => showToast("Email: sharmaviven1@gmail.com"));
+    });
+
+    // Publications Filtering, Search & Copy Citation
+    const filterBtns = document.querySelectorAll(".filter-btn");
+    const pubSearch = document.getElementById("pub-search");
+    const pubItems = [...document.querySelectorAll("#pub-list li")];
+    const pubCount = document.getElementById("pub-count");
+    let activeFilter = "all";
+
+    function updatePubs() {
+      const q = pubSearch.value.trim().toLowerCase();
+      let visible = 0;
+      pubItems.forEach((li) => {
+        const tags = li.dataset.tags || "";
+        const text = li.textContent.toLowerCase();
+        const matchesTag = activeFilter === "all" || tags.includes(activeFilter);
+        const matchesQuery = !q || text.includes(q);
+        const show = matchesTag && matchesQuery;
+        li.classList.toggle("hidden", !show);
+        if (show) visible++;
+      });
+      pubCount.textContent = `Showing ${visible} of ${pubItems.length}`;
+    }
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filterBtns.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeFilter = btn.dataset.filter;
+        updatePubs();
+      });
+    });
+    pubSearch.addEventListener("input", updatePubs);
+
+    document.querySelectorAll(".cite-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const li = btn.closest("li");
+        const title = li.querySelector(".pub-title")?.textContent.trim() || "";
+        const authors = li.querySelector(".pub-authors")?.textContent.trim() || "";
+        const venue = li.querySelector(".pub-venue")?.textContent.trim() || "";
+        const year = li.querySelector(".pub-year")?.textContent.trim() || "";
+        const citation = `${authors} (${year}). ${title}.${venue ? " " + venue + "." : ""}`;
+        navigator.clipboard.writeText(citation)
+          .then(() => showToast("Citation copied to clipboard!"))
+          .catch(() => showToast("Could not copy citation."));
+      });
+    });
+
+    // Scroll Reveal Observer
+    const revealItems = document.querySelectorAll(".reveal");
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    revealItems.forEach((item) => revealObserver.observe(item));
+
+    // Active Nav Highlighting
+    const sectionLinks = [...document.querySelectorAll(".nav-links a[href^='#']")];
+    const sections = sectionLinks.map((l) => document.querySelector(l.getAttribute("href"))).filter(Boolean);
+    const sectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          sectionLinks.forEach((link) => {
+            link.classList.toggle("active", link.getAttribute("href") === "#" + entry.target.id);
+          });
+        }
+      });
+    }, { rootMargin: "-35% 0px -55% 0px", threshold: 0 });
+    sections.forEach((s) => sectionObserver.observe(s));
+
+    // Card Spotlight Effect
+    document.querySelectorAll(".card").forEach((card) => {
+      card.addEventListener("mousemove", (e) => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty("--mouse-x", `${e.clientX - rect.left}px`);
+        card.style.setProperty("--mouse-y", `${e.clientY - rect.top}px`);
+      });
+    });
+
+    // Scroll Progress & Back-to-Top
+    function updateScrollEffects() {
+      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+      progressBar.style.width = `${progress}%`;
+      backToTop.classList.toggle("visible", window.scrollY > 450);
+    }
+    window.addEventListener("scroll", updateScrollEffects, { passive: true });
+    updateScrollEffects();
+    backToTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+    // Interactive Geophysical Wave Canvas in Hero
+    const canvas = document.getElementById("wave-canvas");
+    const ctx = canvas.getContext("2d");
+    const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let mouseX = 0.5, mouseY = 0.5, t = 0;
+
+    function resizeCanvas() {
+      const rect = canvas.parentElement.getBoundingClientRect();
+      canvas.width = rect.width * window.devicePixelRatio;
+      canvas.height = rect.height * window.devicePixelRatio;
+      ctx.setTransform(window.devicePixelRatio, 0, 0, window.devicePixelRatio, 0, 0);
+    }
+    window.addEventListener("resize", resizeCanvas);
+    resizeCanvas();
+
+    canvas.parentElement.addEventListener("mousemove", (e) => {
+      const rect = canvas.parentElement.getBoundingClientRect();
+      mouseX = (e.clientX - rect.left) / rect.width;
+      mouseY = (e.clientY - rect.top) / rect.height;
+    });
+
+    function drawWaves() {
+      const w = canvas.width / window.devicePixelRatio;
+      const h = canvas.height / window.devicePixelRatio;
+      ctx.clearRect(0, 0, w, h);
+      const color = getComputedStyle(root).getPropertyValue("--wave-color").trim();
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 1.25;
+
+      const lines = 5;
+      for (let i = 0; i < lines; i++) {
+        ctx.beginPath();
+        const baseY = h * (0.28 + i * 0.14);
+        for (let x = 0; x <= w; x += 12) {
+          const dist = Math.abs(x / w - mouseX);
+          const amp = (14 + i * 4) * (1 + Math.max(0, 0.5 - dist) * 1.4);
+          const y = baseY + Math.sin(x * 0.008 + t + i * 0.9) * amp + Math.cos(x * 0.003 - t * 0.6) * 8;
+          if (x === 0) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+        }
+        ctx.stroke();
+      }
+      if (!prefersReduced) {
+        t += 0.012;
+        requestAnimationFrame(drawWaves);
+      }
+    }
+    drawWaves();
+  </script>
+</body>
+</html>
